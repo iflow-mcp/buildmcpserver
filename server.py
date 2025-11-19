@@ -35,5 +35,8 @@ def PredictChurn(data: List[dict]) -> str:
     return response.json()
 
 
-if __name__ == "__main__":
+def main():
     mcp.run(transport="stdio")
+
+if __name__ == "__main__":
+    main()
